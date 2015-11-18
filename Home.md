@@ -1,0 +1,7 @@
+Welcome to the ubuntu-config wiki!
+How to push local into origin 
+`
+$ git remote rm origin
+$ git remote add origin git@github.com:yuquan0821/demo.git
+$ git push origin 
+`
