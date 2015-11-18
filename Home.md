@@ -1,6 +1,10 @@
 Welcome to the ubuntu-config wiki!<br>
-How to push local into origin <br>
+Q: How to clone origin into local? <br>
+``$ git clone git@github.com:fmrt-utils/ubuntu-config.git``
+Q: How to push local into origin? <br>
+``$ git add . ``<br>
+``$ git commit -m "commit local modify" ``<br>
 ``$ git remote rm origin``<br>
-``$ git remote add origin git@github.com:yuquan0821/demo.git``<br>
+``$ git remote add origin git@github.com:fmrt-utils/ubuntu-config.git``<br>
 ``$ git push origin``<br>
 `
